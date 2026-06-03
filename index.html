@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- SECTION: Meta -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Willow & Pine Studio | Book Your Visit</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page gradient-mesh grain">
+      <!-- SECTION: Header -->
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="#top" class="brand" id="top">
+            <span class="brand-mark">W</span>
+            <div class="brand-text">
+              <span class="brand-name">Willow &amp; Pine Studio</span>
+              <span class="brand-tagline">Holistic wellness &amp; bodywork</span>
+            </div>
+          </a>
+          <nav class="nav" aria-label="Primary">
+            <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="nav-toggle-line"></span>
+              <span class="nav-toggle-line"></span>
+            </button>
+            <ul class="nav-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li>
+                <a class="btn btn-primary btn-small" href="#booking">Book now</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <!-- SECTION: Hero / Booking CTA -->
+        <section class="hero" aria-labelledby="hero-heading">
+          <div class="container hero-inner">
+            <div class="hero-copy">
+              <div class="accent-line"></div>
+              <h1 id="hero-heading">Reset your body. Calm your mind.</h1>
+              <p class="hero-subtitle">
+                Book a personalized 60-minute session at Willow &amp; Pine Studio.
+                Thoughtful bodywork, aromatherapy, and breath-led relaxation tailored to you.
+              </p>
+              <form class="hero-booking" id="booking" aria-label="Quick booking form">
+                <div class="hero-booking-row">
+                  <div class="field">
+                    <label for="booking-name">Name</label>
+                    <input id="booking-name" name="name" type="text" autocomplete="name" required />
+                  </div>
+                  <div class="field">
+                    <label for="booking-email">Email</label>
+                    <input
+                      id="booking-email"
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="hero-booking-row">
+                  <div class="field">
+                    <label for="booking-date">Preferred date</label>
+                    <input id="booking-date" name="date" type="date" required />
+                  </div>
+                  <div class="field">
+                    <label for="booking-service">Service</label>
+                    <select id="booking-service" name="service" required>
+                      <option value="" disabled selected>Select a service</option>
+                      <option value="deep-relief">Deep Relief Massage</option>
+                      <option value="restorative">Restorative Ritual</option>
+                      <option value="prenatal">Prenatal Support</option>
+                    </select>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large">
+                  Book my session
+                </button>
+                <p class="hero-footnote">No payment required to reserve. We confirm within one business day.</p>
+                <p class="form-message" aria-live="polite"></p>
+              </form>
+              <dl class="hero-meta">
+                <div>
+                  <dt>Location</dt>
+                  <dd>Downtown Riverside · Oak &amp; 3rd</dd>
+                </div>
+                <div>
+                  <dt>Hours</dt>
+                  <dd>Tue–Sat · 10am – 7pm</dd>
+                </div>
+                <div>
+                  <dt>New clients</dt>
+                  <dd>15% off first visit</dd>
+                </div>
+              </dl>
+            </div>
+            <aside class="hero-panel shadow-dramatic" aria-label="Studio highlights">
+              <div class="hero-panel-badge">Rated 4.9 from 300+ visits</div>
+              <h2>Find your quiet place.</h2>
+              <p>
+                A warm, plant-filled studio with heated tables, curated playlists, and therapists who
+                listen first.
+              </p>
+              <ul class="hero-list">
+                <li>Licensed massage therapists</li>
+                <li>Customized pressure &amp; focus areas</li>
+                <li>Aromatherapy and hot stones available</li>
+              </ul>
+            </aside>
+          </div>
+        </section>
+
+        <!-- SECTION: About -->
+        <section class="section" id="about" aria-labelledby="about-heading">
+          <div class="container section-inner">
+            <div class="section-header">
+              <span class="eyebrow">About the studio</span>
+              <h2 id="about-heading">Care that moves at your pace.</h2>
+              <p>
+                Willow &amp; Pine Studio is a small, appointment-only practice focused on helping
+                you reconnect with your body. Every session begins with a short check-in so we
+                can tailor pressure, focus areas, and sensory details to what you need that day.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: Services -->
+        <section class="section" id="services" aria-labelledby="services-heading">
+          <div class="container section-inner">
+            <div class="section-header">
+              <span class="eyebrow">Services</span>
+              <h2 id="services-heading">Choose your kind of calm.</h2>
+              <p>Three core sessions designed for different bodies, seasons, and nervous systems.</p>
+            </div>
+            <div class="services-grid">
+              <article class="card service-card shadow-soft">
+                <h3>Deep Relief Massage</h3>
+                <p class="service-tagline">Focused work for tense, overworked bodies.</p>
+                <p>
+                  Slow, precise pressure to release chronic tension in the neck, shoulders, and back,
+                  paired with breath cues to help the body fully let go.
+                </p>
+                <ul class="service-meta">
+                  <li>60 or 90 minutes</li>
+                  <li>Ideal for desk workers &amp; athletes</li>
+                </ul>
+                <p class="service-price">From $95 / session</p>
+                <button class="btn btn-outline service-cta" data-scroll-target="#booking">
+                  Book Deep Relief
+                </button>
+              </article>
+
+              <article class="card service-card shadow-soft">
+                <h3>Restorative Ritual</h3>
+                <p class="service-tagline">Gentle, grounding, and deeply soothing.</p>
+                <p>
+                  A slow, rhythmic full-body massage with warm oil, calming aromatherapy, and a
+                  longer closing rest to reset your nervous system.
+                </p>
+                <ul class="service-meta">
+                  <li>75 minutes</li>
+                  <li>For burnout, anxiety, and busy seasons</li>
+                </ul>
+                <p class="service-price">$120 / session</p>
+                <button class="btn btn-outline service-cta" data-scroll-target="#booking">
+                  Book Restorative Ritual
+                </button>
+              </article>
+
+              <article class="card service-card shadow-soft">
+                <h3>Prenatal Support</h3>
+                <p class="service-tagline">Thoughtful care for you and baby.</p>
+                <p>
+                  Side-lying positioning, extra cushioning, and specialized techniques to ease
+                  low-back, hip, and leg discomfort throughout pregnancy.
+                </p>
+                <ul class="service-meta">
+                  <li>60 minutes</li>
+                  <li>2nd &amp; 3rd trimester friendly</li>
+                </ul>
+                <p class="service-price">$105 / session</p>
+                <button class="btn btn-outline service-cta" data-scroll-target="#booking">
+                  Book Prenatal Support
+                </button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: FAQ -->
+        <section class="section section-alt" id="faq" aria-labelledby="faq-heading">
+          <div class="container section-inner">
+            <div class="section-header">
+              <span class="eyebrow">FAQ</span>
+              <h2 id="faq-heading">Questions, already answered.</h2>
+              <p>
+                Not sure what to expect? These are some of the most common questions new clients ask
+                before they book.
+              </p>
+            </div>
+            <div class="faq-list" role="list">
+              <article class="faq-item card" role="listitem">
+                <button class="faq-question" aria-expanded="false">
+                  <span>What should I do before my first appointment?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" hidden>
+                  <p>
+                    Arrive 10 minutes early to complete a short intake form and share any areas of
+                    focus or health considerations. Comfortable clothing and hydrated bodies are
+                    always helpful.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item card" role="listitem">
+                <button class="faq-question" aria-expanded="false">
+                  <span>What is your cancellation policy?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" hidden>
+                  <p>
+                    You can cancel or reschedule up to 24 hours before your appointment at no
+                    charge. Late cancellations or no-shows may be charged 50% of the session fee.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item card" role="listitem">
+                <button class="faq-question" aria-expanded="false">
+                  <span>Do you accept same-day bookings?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" hidden>
+                  <p>
+                    When availability allows, yes. The quickest way to check is to submit the form
+                    above with "same-day" in the notes or call the studio directly.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item card" role="listitem">
+                <button class="faq-question" aria-expanded="false">
+                  <span>Can I book for someone else as a gift?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" hidden>
+                  <p>
+                    Absolutely. You can reserve under their name and note that it's a gift, or
+                    purchase a digital gift card that they can redeem when they're ready.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION: Contact -->
+        <section class="section" id="contact" aria-labelledby="contact-heading">
+          <div class="container contact-grid section-inner">
+            <div>
+              <div class="section-header">
+                <span class="eyebrow">Contact</span>
+                <h2 id="contact-heading">Visit the studio or reach out.</h2>
+                <p>Have a question before you book? We are happy to help by phone or email.</p>
+              </div>
+              <dl class="contact-details">
+                <div>
+                  <dt>Phone</dt>
+                  <dd><a href="tel:+15551234567">(555) 123–4567</a></dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd><a href="mailto:hello@willowpinestudio.com">hello@willowpinestudio.com</a></dd>
+                </div>
+                <div>
+                  <dt>Address</dt>
+                  <dd>214 Oak Street, Suite 3 · Riverside</dd>
+                </div>
+                <div>
+                  <dt>Parking</dt>
+                  <dd>Street parking and nearby public garage</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="map-card card shadow-soft" aria-label="Map placeholder">
+              <div class="map-visual grid-pattern"></div>
+              <p class="map-caption">Exact directions are sent in your confirmation email.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- SECTION: Footer -->
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p>&copy; <span id="year"></span> Willow &amp; Pine Studio. All rights reserved.</p>
+          <p class="footer-note">This is a demo booking page built for practice.</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
